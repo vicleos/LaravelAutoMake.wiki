@@ -4,9 +4,9 @@
 4. 实例化并使用 LAM :
 ``` php
 ...
+// Sotrage 获取文件的默认路径为 `storage\app\`
 $content = Storage::get('exampleRaw.txt');
 $autoMaker = new AutoMakeFileParser();
-$parseRst = $autoMaker->parse($content);
-$autoMaker->makeFiles($parseRst);
+$autoMaker->parse($content)->makeFiles();
 ...
 ```
